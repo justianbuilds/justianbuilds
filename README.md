@@ -1,11 +1,5 @@
 <p align="center">
-  <a href="https://x.com/justianbuilds">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-      <img alt="Ian (@justianbuilds) — Frontier AI Explorer & Hands-On Builder" src="assets/hero-dark.svg" width="100%">
-    </picture>
-  </a>
+  <a href="https://x.com/justianbuilds"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"><img alt="Ian (@justianbuilds) — Frontier AI Explorer & Hands-On Builder" src="assets/hero-dark.svg" width="100%"></picture></a>
 </p>
 
 <p align="center">
@@ -19,21 +13,8 @@
 ### Featured Open-Source
 
 <p align="center">
-  <a href="https://github.com/justianbuilds/OpenPersonGS">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/card-openpersongs-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-openpersongs-light.svg">
-      <img alt="OpenPersonGS — Single-photo 1.63M-splat 3DGS human avatar pipeline on a single RTX 3090" src="assets/card-openpersongs-dark.svg" width="49%">
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://github.com/justianbuilds/codex-gemini-config">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/card-config-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-config-light.svg">
-      <img alt="codex-gemini-config — Shared AGENTS.md, GEMINI.md, rules, and 24 KB hygiene auditor" src="assets/card-config-dark.svg" width="49%">
-    </picture>
-  </a>
+  <a href="https://github.com/justianbuilds/OpenPersonGS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-openpersongs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-openpersongs-light.svg"><img alt="OpenPersonGS — Single-photo 1.63M-splat 3DGS human avatar pipeline on a single RTX 3090" src="assets/card-openpersongs-dark.svg" width="49%"></picture></a>
+  <a href="https://github.com/justianbuilds/codex-gemini-config"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-config-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-config-light.svg"><img alt="codex-gemini-config — Shared AGENTS.md, GEMINI.md, rules, and 24 KB hygiene auditor" src="assets/card-config-dark.svg" width="49%"></picture></a>
 </p>
 
 ### What Drops First on X ([@justianbuilds](https://x.com/justianbuilds))
